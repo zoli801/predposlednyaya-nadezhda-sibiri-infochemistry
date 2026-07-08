@@ -1,0 +1,10 @@
+{
+  "ppm_mae_mean": 25.535637230041647,
+  "time_mae_mean": 45.64113920180352,
+  "potential_mae_mean": 4.007134170699251,
+  "current_mae_mean": 0.003137414889847655,
+  "time_corr_mean": -0.04307124082465483,
+  "potential_corr_mean": -0.029010542202231215,
+  "current_corr_mean": 0.10668688337236154,
+  "current_dtw_mean": 0.0009056533926298697
+}

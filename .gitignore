@@ -1,0 +1,27 @@
+# macOS and editor files
+.DS_Store
+._*
+__MACOSX/
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Temporary and generated QA previews
+tmp/
+docs/presentation_preview/
+*.inspect.ndjson
+
+# Duplicated archive exports.
+# The repository keeps the extracted folders instead.
+*.zip
+

@@ -1,0 +1,20 @@
+{
+  "team": "Предпоследняя надежда Сибири",
+  "status": "ready",
+  "missing": [],
+  "final_model": "ElectroGAN-CondFormer",
+  "seed": 42,
+  "gan_test_metrics": {
+    "mae_mean": 0.001356470988996859,
+    "dtw_mean": 0.00034386098922264334,
+    "corr_mean": 0.8960559281168406
+  },
+  "split_info": {
+    "train_size": 4221,
+    "val_size": 903,
+    "test_size": 910,
+    "train_groups": 603,
+    "val_groups": 129,
+    "test_groups": 130
+  }
+}

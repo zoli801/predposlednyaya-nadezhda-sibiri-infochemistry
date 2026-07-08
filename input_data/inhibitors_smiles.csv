@@ -1,0 +1,5 @@
+﻿Molecule;In_data;SMILES
+2-Mercaptobenzothiazole;inh_1;C1=CC=C2C(=C1)NC(=S)S2
+4-benzylpiperazine;inh_2;C1CN(CCN1)CC2=CC=CC=C2
+benzothiazole;inh_3;C1=CC=C2C(=C1)N=CS2
+Tolyltriazole;inh_4;CC1=C2C(=CC=C1)[N-]N=N2.[Na+]

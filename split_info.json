@@ -1,0 +1,8 @@
+{
+  "train_size": 4221,
+  "val_size": 903,
+  "test_size": 910,
+  "train_groups": 603,
+  "val_groups": 129,
+  "test_groups": 130
+}
